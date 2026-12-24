@@ -1,0 +1,86 @@
+[
+  {
+    "id": "QA-01",
+    "question": "What is the current maximum Default Loss Guarantee (DLG) percentage allowed for digital lending LSPs and how long can invocation take?",
+    "expected_active_ids": ["RBI-DOR-2023-041"],
+    "forbidden_stale_ids": ["RBI-DNBR-2020-092"],
+    "must_mention": ["5 percent", "120 days"]
+  },
+  {
+    "id": "QA-02",
+    "question": "What is the latest turnover threshold for mandatory GST e-invoicing via IRP?",
+    "expected_active_ids": ["GST-INV-2023-031"],
+    "forbidden_stale_ids": ["GST-INV-2021-009"],
+    "must_mention": ["5 crore", "30 days"]
+  },
+  {
+    "id": "QA-03",
+    "question": "When must SEBI regulated entities report critical cybersecurity incidents under CSCRF?",
+    "expected_active_ids": ["SEBI-CSCRF-2024-074"],
+    "forbidden_stale_ids": [],
+    "must_mention": ["6 hours", "CERT-In"]
+  },
+  {
+    "id": "QA-04",
+    "question": "What are the current rules for retail API algorithmic trading orders above 10 orders per second?",
+    "expected_active_ids": ["SEBI-ALGO-2025-012"],
+    "forbidden_stale_ids": ["SEBI-ALGO-2022-033"],
+    "must_mention": ["Algo ID", "static whitelisted IPs"]
+  },
+  {
+    "id": "QA-05",
+    "question": "Which liveness and CKYCR upload requirements apply to V-CIP onboarding today?",
+    "expected_active_ids": ["RBI-KYC-2024-063"],
+    "forbidden_stale_ids": ["RBI-KYC-2021-019"],
+    "must_mention": ["liveness", "CKYCR", "10 working days"]
+  },
+  {
+    "id": "QA-06",
+    "question": "What is the UPI AutoPay AFA exemption limit for mutual funds and insurance premiums?",
+    "expected_active_ids": ["RBI-UPI-2023-105"],
+    "forbidden_stale_ids": [],
+    "must_mention": ["1,00,000"]
+  },
+  {
+    "id": "QA-07",
+    "question": "Do top 150 listed companies need reasonable assurance on BRSR Core disclosures?",
+    "expected_active_ids": ["SEBI-BRSR-2023-121"],
+    "forbidden_stale_ids": ["SEBI-BRSR-2021-056"],
+    "must_mention": ["reasonable assurance", "150"]
+  },
+  {
+    "id": "QA-08",
+    "question": "What are the net worth and escrow segregation rules for offline point-of-sale payment aggregators?",
+    "expected_active_ids": ["RBI-PA-2024-088"],
+    "forbidden_stale_ids": [],
+    "must_mention": ["25 crore", "escrow"]
+  },
+  {
+    "id": "QA-09",
+    "question": "Are SEBI intermediaries responsible for AI and ML model outputs used in investor advice?",
+    "expected_active_ids": ["SEBI-AI-2024-052"],
+    "forbidden_stale_ids": [],
+    "must_mention": ["solely responsible", "bias audits"]
+  },
+  {
+    "id": "QA-10",
+    "question": "How does the GST Invoice Management System affect Input Tax Credit for rejected invoices?",
+    "expected_active_ids": ["GST-ITC-2024-045"],
+    "forbidden_stale_ids": [],
+    "must_mention": ["rejected", "GSTR-2B"]
+  },
+  {
+    "id": "QA-11",
+    "question": "What card data retention exceptions exist for card-on-file tokenisation chargebacks?",
+    "expected_active_ids": ["RBI-DPSS-2022-077"],
+    "forbidden_stale_ids": [],
+    "must_mention": ["September 30, 2022", "chargebacks"]
+  },
+  {
+    "id": "QA-12",
+    "question": "What is the maximum balance allowed for full-KYC PPI wallets under interoperability rules?",
+    "expected_active_ids": ["RBI-PPI-2022-014"],
+    "forbidden_stale_ids": [],
+    "must_mention": ["2,00,000"]
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "n_triples": 12,
+  "lora_config": {
+    "base_model": "Qwen/Qwen2.5-3B-Instruct",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "task": "regulatory_query_rewriting_and_citation_grounding"
+  },
+  "triples": [
+    {
+      "query": "What is the current maximum Default Loss Guarantee (DLG) percentage allowed for digital lending LSPs and how long can invocation take?",
+      "positive_id": "RBI-DOR-2023-041",
+      "positive_text": "This circular supersedes RBI-DNBR-2020-092. Total Default Loss Guarantee cover provided by an LSP shall not exceed 5 percent of the amount of that loan portfolio. DLG must be invoked within a maximum overdue period of 120 days and backed by cash deposit, fixed deposit lien, or bank guarantee.",
+      "negative_id": "RBI-DNBR-2020-092",
+      "negative_text": "Regulated Entities may enter into First Loss Default Guarantee arrangements with Lending Service Providers up to 15 percent of the loan portfolio without prior cap restrictions, provided quarterly board reporting is maintained.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "What is the latest turnover threshold for mandatory GST e-invoicing via IRP?",
+      "positive_id": "GST-INV-2023-031",
+      "positive_text": "This circular supersedes GST-INV-2021-009. Effective August 1, 2023, businesses with aggregate annual turnover above Rs 5 crore must generate e-invoices on the IRP. Tax invoices above Rs 100 crore must be reported to IRP within 30 days.",
+      "negative_id": "GST-INV-2021-009",
+      "negative_text": "Registered persons with aggregate annual turnover exceeding Rs 50 crore in any preceding financial year must issue GST e-invoices via the Invoice Registration Portal (IRP) with a signed QR code.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "When must SEBI regulated entities report critical cybersecurity incidents under CSCRF?",
+      "positive_id": "SEBI-CSCRF-2024-074",
+      "positive_text": "All SEBI regulated entities must adopt CSCRF controls, report critical cybersecurity incidents to CERT-In and SEBI within 6 hours of detection, run bi-annual VAPT audits, and maintain immutable offline backups.",
+      "negative_id": "SEBI-BRSR-2021-056",
+      "negative_text": "Top 1,000 listed entities by market capitalization shall submit BRSR disclosures inside their annual report starting FY 2022-23 without mandatory third-party reasonable assurance.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "What are the current rules for retail API algorithmic trading orders above 10 orders per second?",
+      "positive_id": "SEBI-ALGO-2025-012",
+      "positive_text": "This circular supersedes SEBI-ALGO-2022-033. Every retail API order exceeding 10 orders per second must carry a unique exchange-issued Algo ID, use static whitelisted IPs, and expire OAuth API sessions daily.",
+      "negative_id": "SEBI-ALGO-2022-033",
+      "negative_text": "Stock brokers offering retail APIs should require two-factor authentication and review open API orders above internal rate thresholds. Formal exchange algo tagging for retail APIs remains optional pending final circular.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "Which liveness and CKYCR upload requirements apply to V-CIP onboarding today?",
+      "positive_id": "RBI-KYC-2024-063",
+      "positive_text": "This circular supersedes RBI-KYC-2021-019. V-CIP sessions must apply randomized liveness detection checks against spoofing and deepfakes, store encrypted session recordings with audit logs, and upload KYC records to CKYCR within 10 working days.",
+      "negative_id": "RBI-KYC-2021-019",
+      "negative_text": "Banks may use V-CIP for onboarding individual customers using live audio-visual interaction with an official. Geo-tagging must verify customer presence inside India and PAN verification must occur during the live session.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "What is the UPI AutoPay AFA exemption limit for mutual funds and insurance premiums?",
+      "positive_id": "RBI-UPI-2023-105",
+      "positive_text": "The additional factor of authentication exemption limit for recurring UPI AutoPay mandates is raised from Rs 15,000 to Rs 1,00,000 per transaction specifically for mutual fund subscriptions, insurance premiums, and credit card repayments.",
+      "negative_id": "RBI-DNBR-2020-092",
+      "negative_text": "Regulated Entities may enter into First Loss Default Guarantee arrangements with Lending Service Providers up to 15 percent of the loan portfolio without prior cap restrictions, provided quarterly board reporting is maintained.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "Do top 150 listed companies need reasonable assurance on BRSR Core disclosures?",
+      "positive_id": "SEBI-BRSR-2023-121",
+      "positive_text": "This circular supersedes SEBI-BRSR-2021-056. Top 150 listed companies must obtain reasonable assurance on BRSR Core KPIs starting FY 2023-24, expanding to the top 1,000 entities by FY 2026-27 alongside value-chain disclosures.",
+      "negative_id": "SEBI-BRSR-2021-056",
+      "negative_text": "Top 1,000 listed entities by market capitalization shall submit BRSR disclosures inside their annual report starting FY 2022-23 without mandatory third-party reasonable assurance.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "What are the net worth and escrow segregation rules for offline point-of-sale payment aggregators?",
+      "positive_id": "RBI-PA-2024-088",
+      "positive_text": "This circular amends RBI-PA-2020-027. Payment Aggregators handling physical point-of-sale devices must also meet the Rs 25 crore net worth threshold, perform merchant KYB verification, and segregate domestic escrow accounts from cross-border OPGSP flows.",
+      "negative_id": "RBI-PA-2020-027",
+      "negative_text": "Non-bank Payment Aggregators must maintain a minimum net worth of Rs 15 crore at application and Rs 25 crore within three years. Settlement funds must stay inside an escrow account with a scheduled commercial bank.",
+      "negative_is_stale": false
+    },
+    {
+      "query": "Are SEBI intermediaries responsible for AI and ML model outputs used in investor advice?",
+      "positive_id": "SEBI-AI-2024-052",
+      "positive_text": "Market intermediaries deploying AI or ML models for investor advice, order execution, or risk monitoring remain solely responsible for model outputs, data confidentiality, explainability documentation, and periodic bias audits.",
+      "negative_id": "SEBI-BRSR-2021-056",
+      "negative_text": "Top 1,000 listed entities by market capitalization shall submit BRSR disclosures inside their annual report starting FY 2022-23 without mandatory third-party reasonable assurance.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "How does the GST Invoice Management System affect Input Tax Credit for rejected invoices?",
+      "positive_id": "GST-ITC-2024-045",
+      "positive_text": "Recipients can accept, reject, or keep pending supplier invoices in the Invoice Management System before GSTR-2B auto-population. Input Tax Credit cannot be claimed for rejected invoices until the supplier issues an amendment or credit note.",
+      "negative_id": "GST-INV-2021-009",
+      "negative_text": "Registered persons with aggregate annual turnover exceeding Rs 50 crore in any preceding financial year must issue GST e-invoices via the Invoice Registration Portal (IRP) with a signed QR code.",
+      "negative_is_stale": true
+    },
+    {
+      "query": "What card data retention exceptions exist for card-on-file tokenisation chargebacks?",
+      "positive_id": "RBI-DPSS-2022-077",
+      "positive_text": "This circular amends RBI-DPSS-2021-118. The card-on-file tokenisation deadline is extended to September 30, 2022. Issuers and networks may retain limited transaction identifiers solely for dispute resolution, chargebacks, and reconciliation.",
+      "negative_id": "RBI-DPSS-2021-118",
+      "negative_text": "No entity in the card transaction chain other than card issuers and card networks shall store actual card data after December 31, 2021. Merchants must purge legacy card-on-file records by the deadline.",
+      "negative_is_stale": false
+    },
+    {
+      "query": "What is the maximum balance allowed for full-KYC PPI wallets under interoperability rules?",
+      "positive_id": "RBI-PPI-2022-014",
+      "positive_text": "Full-KYC PPI issuers must enable UPI interoperability for all wallets. Maximum outstanding balance for full-KYC PPIs is capped at Rs 2,00,000 while small PPIs without full KYC are capped at Rs 10,000 monthly loading.",
+      "negative_id": "RBI-DNBR-2020-092",
+      "negative_text": "Regulated Entities may enter into First Loss Default Guarantee arrangements with Lending Service Providers up to 15 percent of the loan portfolio without prior cap restrictions, provided quarterly board reporting is maintained.",
+      "negative_is_stale": true
+    }
+  ]
+}
